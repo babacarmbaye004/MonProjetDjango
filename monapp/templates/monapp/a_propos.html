@@ -1,0 +1,9 @@
+{% extends 'monapp/base.html' %}
+{% load static %} {% block titre %}À propos de nous{% endblock %}
+
+{% block contenu %}
+    <h1>À propos</h1>
+    <p>Nous sommes des apprentis développeurs Django !</p>
+
+    <img src="{% static 'monapp/images/photo.jpg' %}" alt="Ma photo" style="width: 300px;">
+{% endblock %}

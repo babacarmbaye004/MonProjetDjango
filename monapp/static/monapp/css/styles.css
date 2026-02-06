@@ -1,0 +1,5 @@
+body { font-family: sans-serif; background-color: #f4f4f4; }
+nav { background: #333; padding: 10px; }
+nav ul li { display: inline; margin-right: 15px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+footer { margin-top: 50px; color: gray; font-size: 0.8em; }
